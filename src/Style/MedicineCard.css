@@ -1,0 +1,28 @@
+.med {
+    margin: 15px 0px;
+}
+
+.card-image {
+    height: 250px;
+}
+
+.card-body .title {
+    font-weight: 780;
+}
+
+.card-text {
+    font-weight: 500;
+    font-size: large;
+}
+
+.price {
+    text-align: center;
+    font-weight: 700;
+    font-size: large;
+}
+
+.card-body .btn {
+    font-size: large;
+    font-weight: 400;
+    background-color: rgb(5, 37, 54);
+}

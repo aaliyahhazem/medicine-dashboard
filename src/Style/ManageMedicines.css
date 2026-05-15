@@ -1,0 +1,13 @@
+.image-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+}
+
+tbody {
+    font-weight: 500;
+}
+
+.header .btn {
+    height: 40px;
+}
